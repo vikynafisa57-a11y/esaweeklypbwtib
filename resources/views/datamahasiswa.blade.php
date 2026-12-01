@@ -6,7 +6,12 @@
     <h3>Data Mahasiswa</h3>
 </div>
 
-<button type="button" class="btn-solid theme-success">Tambah</button>
+<a href="/tambahmahasiswa" type="button" class="btn-solid theme-success">Tambah</a>
+@if (session('success'))
+<div class="alert theme-success" role="alert">
+  <p>{{session('success')}}</p>
+</div>
+@endif
 
 <div class="border rounded overflow-hidden mt-4">
     <table class="table table-striped mb-0 ">
@@ -24,11 +29,11 @@
         </thead>
         <tbody>
 
-            <?php $no = 1 ?>
+            <?php $no = 1; ?>
             @foreach ($datas as $data)
 
             <tr>
-                <th>{{$no}}</th>
+                <th>{{$no++}}</th>
                 <td>{{ $data-> nama}}</td>
                 <td>{{ $data-> nim}}</td>
                 <td>{{ $data-> prodi}}</td>
