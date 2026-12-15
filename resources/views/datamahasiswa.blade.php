@@ -40,9 +40,15 @@
                 <td>{{ $data-> email}}</td>
                 <td>{{ $data-> nohp}}</td>
                 <td>{{ $data-> foto}}</td>
-                <td><button type="button" class="btn-solid theme-primary">Edit</button>
-                    <button type="button" class="btn-solid theme-danger">Hapus</button>
-                </td>
+                <td>
+                    <a href="/tampildata/{{ $data->id }}" type="button"
+                 class="btn-solid theme-primary">Edit</a>
+                    <a href="/hapusdata/{{$data->id}}" type="button" 
+                    class="btn-solid theme-danger"
+                    onclick="return confirm('yakin?')" >Hapus</a>
+
+</td>
+              
 
 
             </tr>

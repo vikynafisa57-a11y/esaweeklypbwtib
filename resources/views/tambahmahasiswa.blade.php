@@ -6,6 +6,8 @@
 <div class="container text-center mt-4 mb-6">
     <h3>Tambah Data Mahasiswa</h3>
 </div>
+<div class="row justify-content-center"></div>
+
 <div class="card mb-4 mx-auto" style="max-width: 520px;">
     <div class="cardbody">
         <div class="row justify-content-center">
@@ -48,6 +50,8 @@
 </form>
             </div>
         </div>
+    </div>
+
     </div>
 </div>
 
